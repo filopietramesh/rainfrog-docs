@@ -14,17 +14,30 @@ Rainfrog's **Video Generator** produces short-form campaign clips from the same 
 
 Video uses a dedicated **Video Generator** node — it is not a mode on the Image Generator. Select a model on the node. The input handles update to match that model. Connect images, frames, text, or video references as shown, then click **Generate**. Credit cost and duration options appear on the node before you run.
 
-Video generation is available on paid plans and typically costs more credits than a still.
+Video generation is available on paid plans and typically costs more credits than a still. The 3-day Hobby trial includes image generation only; start the full subscription to unlock video models.
 
 ## Video models
 
 | Model | Typical inputs |
 |---|---|
+| **Seedance 2.5** (default) / **Seedance 2.0** | **Character**, **Products**, **Environment**, **Image assets**, **Video assets** |
+| **HappyWan** | **Character**, **Products**, **Environment**, **Image assets**, up to 10 **Video assets** (2–45 seconds each, 45 seconds total, under 100 MB each) |
+| **Kling 3.0** | **First Frame**, optional **Last Frame**, optional **References**, optional **Text** |
 | **Kling 2.6** | **Image**, optional **End image**, optional **Text** |
-| **Kling 3.0** (default) | **First Frame**, optional **Last Frame**, optional **References**, optional **Text** |
-| **Seedance 2.0** / **Seedance 2.5** | **Character**, **Products**, **Environment**, **Image assets**, **Video assets** |
 
-Use Image nodes, Video nodes, Full Body outputs, or Image Generator results as sources for those handles when the connection types match.
+Use Image nodes, Video nodes, Full Body outputs, Character Sheet outputs, or Image Generator results as sources for those handles when the connection types match.
+
+## Prompt Studio
+
+Seedance and HappyWan nodes include **Prompt Studio**. Open it from the node to write direction with the assets already connected to the generator.
+
+- Tag a character, product, environment, image, or video with `@` so the prompt refers to the exact connected asset.
+- Choose a **Camera Look** for the whole video, such as a cinema grade or amateur capture style.
+- Use **Auto Mode** when you want one prompt enhanced into a shot plan.
+- Use **Multi-shot Mode** to write each shot yourself with its own duration and camera movement.
+- Use **Video Edit** when a reference video is connected and you want to add, remove, replace, or change something while keeping the source clip's length and frame.
+
+You can use your handwritten prompt as-is, or choose **Enhance prompt** in Auto or Multi-shot mode. Enhancing costs credits; the button shows the cost. Enhanced prompts are saved as versions, so you can refine and compare them before generating. The final video generation cost is still shown on the Video Generator before you click **Generate**.
 
 ## Adding a Video Generator
 
@@ -36,7 +49,7 @@ Use Image nodes, Video nodes, Full Body outputs, or Image Generator results as s
     From the floating dock, add a **Video Generator** node.
   </Step>
   <Step title="Choose a model">
-    Pick Kling 2.6, Kling 3.0, Seedance 2.0, or Seedance 2.5. Confirm the input handles that appear.
+    Pick Seedance 2.5, Seedance 2.0, HappyWan, Kling 3.0, or Kling 2.6. Confirm the input handles that appear.
   </Step>
   <Step title="Connect inputs">
     Wire the frames, references, text, or media the model asks for. Keep subject and style consistent with your still campaign when you want matching motion.
@@ -59,7 +72,9 @@ Use Image nodes, Video nodes, Full Body outputs, or Image Generator results as s
 - Prefer environments with clear spatial structure (studio, room, defined outdoor) over highly abstract scenes
 - Use a character pose that reads clearly as a starting frame
 - Keep product and character references consistent with your image workflow
+- For HappyWan, keep output length between 2 and 45 seconds and reference clips within the validated limits; longer or oversized clips are rejected before generation
+- For a video edit, connect the source clip first, then describe the change in Prompt Studio's **Video Edit** mode
 
 <Tip>
-  Generate a strong Image Generator result first, then connect that image into the Video Generator as the starting frame for Kling models.
+  Generate a strong Image Generator result first, then connect that image into the Video Generator as a frame or reference, depending on the model.
 </Tip>
