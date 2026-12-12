@@ -16,8 +16,8 @@ Use the **Image Generator** node for stills. Wire in a product, character, style
 
 Each run produces a new result on that node. Previous results stay in the node's history so you can compare iterations. Specialized generators work differently:
 
-- **Full Body Generator** — produces **front**, **side**, and **back** views in one run
-- **Character Sheet Generator** — produces one character sheet of a character wearing your products
+- **Full Body Generator** — produces **front**, **side**, and **back** views in one run. Finished fits appear in the **Full Body Fits** picker so you can reuse them across projects.
+- **Character Sheet Generator** — produces one character sheet of a character wearing your products. Finished sheets appear in the **Character Sheets** picker for later video and image workflows.
 
 Reuse the same character, product, style, and environment across runs (or across several generators in one project) to keep a campaign visually consistent.
 
@@ -36,12 +36,12 @@ Combine both patterns to place several referenced items into one environment. Fo
 
 ## Choosing an image model
 
-The Image Generator has a model picker. New Image Generators start on **Rainfrog Core**.
+The Image Generator has a model picker. A new Image Generator added from the **Nodes** dock starts on **Nano Banana Pro**. Image Generators placed by studio templates start on **Rainfrog Core**.
 
 | Model | Notes |
 |---|---|
-| **Rainfrog Core** | Default. No **References** input. |
-| **Nano Banana Pro** | Accepts **References** |
+| **Rainfrog Core** | Used by studio templates. No **References** input. |
+| **Nano Banana Pro** | Default for a new Image Generator. Accepts **References** |
 | **Nano Banana 2.1** | Accepts **References** |
 | **GPT Image 2.5 Sunburst** | Accepts **References**. Up to 2K. |
 | **Seedream 5.0 Pro** | Accepts **References**. Up to 2K. |
@@ -56,9 +56,11 @@ On the node you also pick an **aspect ratio** (`1:1`, `16:9`, `9:16`, `4:3`, `3:
 
 To produce motion, add a **Video Generator** node. Video is a separate node from Image Generator — you do not flip an image node into video mode.
 
-The Video Generator lets you pick a **video model**: **Kling 2.6**, **Kling 3.0** (default), **Seedance 2.0**, or **Seedance 2.5**. Each model expects different inputs, such as a first frame, a last frame, or several character, product, image, and video references. Connect the inputs shown on the node for the model you selected, then generate. The full input list per model is in [Node Canvas](/concepts/node-canvas#video-generator-inputs-by-model).
+The Video Generator lets you pick a **video model**: **Seedance 2.5** (default), **Seedance 2.0**, **HappyWan**, **Kling 3.0**, or **Kling 2.6**. Each model expects different inputs, such as a first frame, a last frame, or several character, product, image, and video references. Connect the inputs shown on the node for the model you selected, then generate. The full input list per model is in [Node Canvas](/concepts/node-canvas#video-generator-inputs-by-model).
 
-Video uses more credits than a typical still, and runtime depends on clip length and model. Details: [Video generation](/guides/video-generation).
+Seedance and HappyWan nodes include **Prompt Studio**, where you can write direction, tag linked elements with `@`, choose a camera look, plan multi-shot videos, or direct a video edit. Enhancing a prompt costs credits; the modal shows the cost before you run it. Details: [Video generation](/guides/video-generation#prompt-studio).
+
+Video uses more credits than a typical still, and runtime depends on clip length, references, and model. Details: [Video generation](/guides/video-generation).
 
 ## Credits
 
