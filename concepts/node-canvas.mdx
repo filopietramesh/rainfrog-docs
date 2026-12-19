@@ -87,10 +87,11 @@ The Image Generator's **References** input takes extra pictures, such as an Imag
 | **Kling 2.6** | **Text**, **Image** (first frame), **End image** |
 | **Kling 3.0** | **Text**, **First Frame**, **Last Frame**, **References** (characters and products) |
 | **Seedance 2.0** / **Seedance 2.5** / **HappyWan** | **Character**, **Products**, **Environment**, **Image assets**, **Video assets** |
+| **Muse 2.0** | **Character**, **Products**, **Environment**, **Image assets** |
 
 New Video Generators start on **Seedance 2.5**. When you switch models, the handles change. Wires that the new model can't use are removed.
 
-Seedance and HappyWan nodes include **Prompt Studio**. Use it to write direction, tag connected elements with `@`, choose a camera look, plan timed shots, or direct an edit to a connected video. See [Video generation](/guides/video-generation#prompt-studio).
+Seedance, HappyWan, and Muse 2.0 nodes include **Prompt Studio**. Use it to write direction, tag connected elements with `@`, choose a camera look, plan timed shots, or direct an edit to a connected video on a model with video inputs. See [Video generation](/guides/video-generation#prompt-studio).
 
 ### Note
 
@@ -102,7 +103,7 @@ Drag from an **output handle** on one node to a matching **input handle** on ano
 
 - Connect outputs to inputs of the same kind, for example **Product Image** to **Products**
 - An image output (an Image node or any generated still) can feed **References** or **Character** on an Image Generator
-- An image output can feed **Image assets** on Seedance/HappyWan, or first/last frame inputs on Kling
+- An image output can feed **Image assets** on Seedance, HappyWan, or Muse 2.0, or first/last frame inputs on Kling
 - To remove a wire, click it and press `Delete`
 
 ### Common patterns

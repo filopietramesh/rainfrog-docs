@@ -22,14 +22,17 @@ Video generation is available on paid plans and typically costs more credits tha
 |---|---|
 | **Seedance 2.5** (default) / **Seedance 2.0** | **Character**, **Products**, **Environment**, **Image assets**, **Video assets** |
 | **HappyWan** | **Character**, **Products**, **Environment**, **Image assets**, up to 10 **Video assets** (2–45 seconds each, 45 seconds total, under 100 MB each) |
+| **Muse 2.0** | **Character**, **Products**, **Environment**, **Image assets**; no **Video assets** input |
 | **Kling 3.0** | **First Frame**, optional **Last Frame**, optional **References**, optional **Text** |
 | **Kling 2.6** | **Image**, optional **End image**, optional **Text** |
+
+Muse 2.0 generates 4–30 second clips at 720p with up to 20 reference images. When exactly one image reference is connected, Muse treats it as the starting frame; otherwise connected images act as visual references.
 
 Use Image nodes, Video nodes, Full Body outputs, Character Sheet outputs, or Image Generator results as sources for those handles when the connection types match.
 
 ## Prompt Studio
 
-Seedance and HappyWan nodes include **Prompt Studio**. Open it from the node to write direction with the assets already connected to the generator.
+Seedance, HappyWan, and Muse 2.0 nodes include **Prompt Studio**. Open it from the node to write direction with the assets already connected to the generator.
 
 - Tag a character, product, environment, image, or video with `@` so the prompt refers to the exact connected asset.
 - Choose a **Camera Look** for the whole video, such as a cinema grade or amateur capture style.
@@ -49,7 +52,7 @@ You can use your handwritten prompt as-is, or choose **Enhance prompt** in Auto 
     From the floating dock, add a **Video Generator** node.
   </Step>
   <Step title="Choose a model">
-    Pick Seedance 2.5, Seedance 2.0, HappyWan, Kling 3.0, or Kling 2.6. Confirm the input handles that appear.
+    Pick Seedance 2.5, Seedance 2.0, HappyWan, Muse 2.0, Kling 3.0, or Kling 2.6. Confirm the input handles that appear.
   </Step>
   <Step title="Connect inputs">
     Wire the frames, references, text, or media the model asks for. Keep subject and style consistent with your still campaign when you want matching motion.
