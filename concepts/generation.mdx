@@ -42,8 +42,10 @@ The Image Generator has a model picker. A new Image Generator added from the **N
 |---|---|
 | **Rainfrog Core** | Used by studio templates. No **References** input. |
 | **Nano Banana Pro** | Default for a new Image Generator. Accepts **References** |
+| **Nano Banana 3** | Accepts **References** |
 | **Nano Banana 2.1** | Accepts **References** |
-| **GPT Image 2.5 Sunburst** | Accepts **References**. Up to 2K. |
+| **Muse Image 2** | Accepts **References**. Up to 2K. |
+| **GPT Image 2.6 Sunburst** | Accepts **References**. Up to 2K. |
 | **Seedream 5.0 Pro** | Accepts **References**. Up to 2K. |
 
 On the node you also pick an **aspect ratio** (`1:1`, `16:9`, `9:16`, `4:3`, `3:4`) and a **resolution** (`1K`, `2K`, `4K`, where the model supports it). The **credit cost for your current settings is shown on the generator before you run**, so you always know what a click will spend.
@@ -56,9 +58,9 @@ On the node you also pick an **aspect ratio** (`1:1`, `16:9`, `9:16`, `4:3`, `3:
 
 To produce motion, add a **Video Generator** node. Video is a separate node from Image Generator — you do not flip an image node into video mode.
 
-The Video Generator lets you pick a **video model**: **Seedance 2.5** (default), **Seedance 2.0**, **HappyWan**, **Kling 3.0**, or **Kling 2.6**. Each model expects different inputs, such as a first frame, a last frame, or several character, product, image, and video references. Connect the inputs shown on the node for the model you selected, then generate. The full input list per model is in [Node Canvas](/concepts/node-canvas#video-generator-inputs-by-model).
+The Video Generator lets you pick a **video model**: **Seedance 2.5** (default), **Seedance 2.0**, **HappyWan**, **Muse 2.0**, **Kling 3.0**, or **Kling 2.6**. Each model expects different inputs, such as a first frame, a last frame, or several character, product, image, and video references. Connect the inputs shown on the node for the model you selected, then generate. The full input list per model is in [Node Canvas](/concepts/node-canvas#video-generator-inputs-by-model).
 
-Seedance and HappyWan nodes include **Prompt Studio**, where you can write direction, tag linked elements with `@`, choose a camera look, plan multi-shot videos, or direct a video edit. Enhancing a prompt costs credits; the modal shows the cost before you run it. Details: [Video generation](/guides/video-generation#prompt-studio).
+Seedance, HappyWan, and Muse 2.0 nodes include **Prompt Studio**, where you can write direction, tag linked elements with `@`, choose a camera look, plan multi-shot videos, or direct a video edit on a model with video inputs. Enhancing a prompt costs credits; the modal shows the cost before you run it. Details: [Video generation](/guides/video-generation#prompt-studio).
 
 Video uses more credits than a typical still, and runtime depends on clip length, references, and model. Details: [Video generation](/guides/video-generation).
 
